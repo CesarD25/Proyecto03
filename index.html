@@ -13,7 +13,7 @@
     <!-- Header -->
     <header class="flex items-center justify-between p-6 bg-gray-800 text-white">
       <div class="flex items-center gap-4">
-        <div class="header-brand">FitLife Gym</div>
+        <div class="header-brand font-bold">FitLife Gym</div>
         <nav class="hidden md:flex gap-6">
           <a href="#planes" class="hover:underline">Planes</a>
           <a href="#servicios" class="hover:underline">Servicios</a>
@@ -90,12 +90,12 @@
           <div class="card">
             <img src="/public/assets/trainer-1.jpg" alt="Entrenador 1" class="w-full h-48 object-cover rounded-lg mb-4">
             <h4 class="font-semibold">Laura Méndez</h4>
-            <p class="text-sm">Especialista en fuerza y acondicionamiento.</p>
+            <p class="text-sm">Instructora de clases grupales y HIIT.</p>
           </div>
           <div class="card">
             <img src="/public/assets/trainer-2.jpg" alt="Entrenador 2" class="w-full h-48 object-cover rounded-lg mb-4">
             <h4 class="font-semibold">Ricardo Paz</h4>
-            <p class="text-sm">Instructor de clases grupales y HIIT.</p>
+            <p class="text-sm">Especialista en fuerza y acondicionamiento.</p>
           </div>
           <div class="card">
             <img src="/public/assets/trainer-3.jpg" alt="Entrenador 3" class="w-full h-48 object-cover rounded-lg mb-4">
@@ -111,10 +111,20 @@
       <h2 class="text-3xl font-bold mb-4">Contacto y ubicación</h2>
       <p class="mb-6">¿Listo para comenzar? Escríbenos por WhatsApp o deja tus datos y te contactamos.</p>
       <div class="flex flex-col md:flex-row items-center justify-center gap-4">
-        <a href="https://wa.me/593999999999" class="px-6 py-3 bg-green-500 rounded-md text-white font-semibold">Enviar mensaje por WhatsApp</a>
-        <a href="mailto:info@fitlifegym.example" class="px-6 py-3 bg-gray-800 rounded-md text-white">Enviar correo</a>
+        
+        <button onclick="window.location.href='https://wa.me/593993271030'" class="px-6 py-3 bg-green-500 rounded-md text-white font-semibold">
+            Enviar mensaje por WhatsApp
+        </button>
       </div>
-      <p class="mt-6 text-sm">Dirección: Av. Central 123, Ciudad — Horarios: Lun–Vie 06:00–22:00</p>
+      <p class="mt-6 text-sm">Dirección: Campus Gustavo Galindo, Guayaquil — Horarios: Lunes a Viernes 06:00–19:00</p>
+      <div style="display: flex; justify-content: center;">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d996.7564164543834!2d-79.96788335869374!3d-2.1438530424314877!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902d73030a7968a5%3A0xc9d0469eda7391f0!2sGimnasio%20de%20Profesores%20de%20la%20ESPOL!5e0!3m2!1ses!2sec!4v1764274900932!5m2!1ses!2sec" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="rounded-2xl"></iframe>
+      </div>
+      <div class="flex flex-col md:flex-row items-center justify-center gap-4 m-6">
+        <button class="px-6 py-3 bg-gray-800 rounded-md text-white" id="formulario">
+            Enviar correo
+        </button>
+    </div>
     </section>
 
     <!-- Footer -->
@@ -124,5 +134,6 @@
 
     <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
     <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/js/file01.js"></script>
   </body>
 </html>
